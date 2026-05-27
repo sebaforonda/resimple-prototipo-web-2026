@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReSimple — Hacemos el reciclaje simple para todos los chilenos | Ley REP</title>
+  <meta name="description" content="ReSimple es el 1er sistema de gestión de envases y embalajes de Chile bajo la Ley REP. Más de 110 municipios, 1.000 empresas socias y app con geolocalización. ¡Recicla hoy!">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="ReSimple">
+  <link rel="canonical" href="https://resimple.cl/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://resimple.cl/">
+  <meta property="og:title" content="ReSimple — Hacemos el reciclaje simple para todos los chilenos">
+  <meta property="og:description" content="1er sistema de gestión de envases de Chile bajo la Ley REP. 110+ municipios, app ciudadana y más de 1.000 empresas socias comprometidas con el reciclaje.">
+  <meta property="og:image" content="https://resimple.cl/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="ReSimple">
+
+  <!-- Twitter/X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@resimplecl">
+  <meta name="twitter:title" content="ReSimple — Reciclaje simple para todos los chilenos">
+  <meta name="twitter:description" content="1er sistema de gestión de envases de Chile bajo la Ley REP. Encuentra tu punto de reciclaje, descarga la app y únete al movimiento.">
+  <meta name="twitter:image" content="https://resimple.cl/og-home.jpg">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Schema: Organization + WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NGO",
+        "@id": "https://resimple.cl/#organization",
+        "name": "ReSimple",
+        "alternateName": "Corporación Sistema Colectivo de Gestión de Envases y Embalajes",
+        "url": "https://resimple.cl",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://resimple.cl/logo.png",
+          "width": 200,
+          "height": 60
+        },
+        "foundingDate": "2021",
+        "description": "Primer sistema de gestión colectivo (GRANSIC) de envases y embalajes de Chile, creado para dar cumplimiento a la Ley REP (Ley 20.920). Corporación privada sin fines de lucro.",
+        "areaServed": { "@type": "Country", "name": "Chile" },
+        "knowsAbout": ["Ley REP", "Ley 20.920", "Reciclaje de envases", "Economía circular", "Gestión de residuos", "GRANSIC"],
+        "numberOfEmployees": { "@type": "QuantitativeValue", "value": "100" },
+        "sameAs": [
+          "https://www.linkedin.com/company/resimple/",
+          "https://www.instagram.com/resimple.cl",
+          "https://www.facebook.com/ReSimpleCL/",
+          "https://www.youtube.com/channel/UCjs6L_52SAsdRFZQZhmWW0A"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@resimple.cl",
+          "contactType": "customer service",
+          "availableLanguage": "Spanish",
+          "areaServed": "CL"
+        },
+        "award": "Marca mejor percibida en circularidad — Estudio Cadem 2025"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://resimple.cl/#website",
+        "url": "https://resimple.cl",
+        "name": "ReSimple",
+        "publisher": { "@id": "https://resimple.cl/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": { "@type": "EntryPoint", "urlTemplate": "https://resimple.cl/buscar?q={search_term_string}" },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://resimple.cl/#webpage",
+        "url": "https://resimple.cl/",
+        "name": "ReSimple — Hacemos el reciclaje simple para todos los chilenos",
+        "isPartOf": { "@id": "https://resimple.cl/#website" },
+        "about": { "@id": "https://resimple.cl/#organization" },
+        "description": "ReSimple organiza, financia y coordina el reciclaje de envases domiciliarios y no domiciliarios en Chile, cumpliendo la Ley REP.",
+        "breadcrumb": { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://resimple.cl/" }] }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Skip to main content -->
+<a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+<!-- ═══════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════ -->
+<header role="banner">
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container navbar__inner">
+      <a href="/" class="navbar__logo" aria-label="ReSimple — Inicio">
+        <div class="navbar__logo-mark" aria-hidden="true">RS</div>
+        <span class="navbar__logo-text">ReSimple</span>
+      </a>
+
+      <ul class="navbar__nav" role="list">
+        <li><a href="/quienes-somos/" class="navbar__link">Quiénes somos</a></li>
+        <li><a href="/ley-rep/" class="navbar__link">Ley REP</a></li>
+        <li><a href="/reciclaje/" class="navbar__link">Reciclaje</a></li>
+        <li>
+          <a href="/para-ti/" class="navbar__link" aria-haspopup="true">Para ti ▾</a>
+        </li>
+        <li><a href="/conocimiento/" class="navbar__link">Conocimiento</a></li>
+        <li><a href="/licitaciones/" class="navbar__link">Licitaciones</a></li>
+      </ul>
+
+      <div class="navbar__cta">
+        <a href="https://ayuda.resimple.cl" class="navbar__link" aria-label="Centro de ayuda">Ayuda</a>
+        <a href="/app-ciudadana/" class="btn btn-primary btn-sm" data-track="app_store_click">
+          📱 Descarga la App
+        </a>
+      </div>
+
+      <button class="navbar__hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <nav class="navbar__mobile" id="mobile-nav" aria-label="Menú móvil">
+      <a href="/quienes-somos/" class="navbar__link">Quiénes somos</a>
+      <a href="/ley-rep/" class="navbar__link">Ley REP</a>
+      <a href="/reciclaje/" class="navbar__link">Reciclaje</a>
+      <a href="/para-ti/empresas/" class="navbar__link">Empresas</a>
+      <a href="/para-ti/municipios/" class="navbar__link">Municipios</a>
+      <a href="/para-ti/gestores/" class="navbar__link">Gestores</a>
+      <a href="/para-ti/recicladores/" class="navbar__link">Recicladores</a>
+      <a href="/conocimiento/" class="navbar__link">Conocimiento</a>
+      <a href="/licitaciones/" class="navbar__link">Licitaciones</a>
+      <a href="/app-ciudadana/" class="btn btn-primary">📱 Descarga la App</a>
+    </nav>
+  </nav>
+</header>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════ -->
+<main id="main-content">
+  <section class="hero" aria-label="Bienvenida">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__eyebrow" aria-label="Distinción">
+          <span>🏆</span>
+          <span>1er GRANSIC de Chile · Ley REP 20.920</span>
+        </div>
+
+        <h1 class="hero__title">
+          Hacemos el reciclaje<br>
+          <em>simple</em> para todos<br>
+          los chilenos
+        </h1>
+
+        <p class="hero__subtitle">
+          Somos el sistema que organiza, financia y opera el reciclaje
+          de envases y embalajes en Chile, cumpliendo la Ley REP
+          con el mayor impacto ambiental posible.
+        </p>
+
+        <div class="hero__actions">
+          <a href="/encuentra-tu-punto-de-reciclaje/" class="btn btn-white btn-lg">
+            📍 Encuentra tu punto de reciclaje
+          </a>
+          <a href="/para-ti/empresas/" class="btn btn-outline-white btn-lg" data-track="empresa_portal_click">
+            ¿Eres empresa? Infórmate →
+          </a>
+        </div>
+
+        <div class="hero__trust" aria-label="Datos de impacto">
+          <div class="hero__trust-item">
+            <strong>110+</strong>
+            <span>Municipios</span>
+          </div>
+          <div class="hero__trust-item">
+            <strong>1.000+</strong>
+            <span>Empresas socias</span>
+          </div>
+          <div class="hero__trust-item">
+            <strong>Arica</strong>
+            <span>a Punta Arenas</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual: mapa estilizado de Chile -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__map-card">
+          <p class="hero__map-title">📍 Puntos activos en Chile</p>
+          <!-- Mapa SVG simplificado de Chile -->
+          <svg viewBox="0 0 140 480" xmlns="http://www.w3.org/2000/svg"
+               style="width:100%;max-width:200px;margin:0 auto;display:block;" aria-hidden="true">
+            <!-- Silueta simplificada de Chile -->
+            <path d="M70,10 C75,12 80,14 85,18 C90,22 92,28 88,35
+                     C84,42 80,45 82,52 C84,59 87,62 85,70
+                     C83,78 80,82 78,90 C76,98 78,105 75,115
+                     C72,125 68,130 66,140 C64,150 67,158 65,170
+                     C63,182 60,188 58,200 C56,212 59,220 57,232
+                     C55,244 52,250 50,265 C48,280 51,288 50,302
+                     C49,316 47,325 46,340 C45,355 48,362 47,375
+                     C46,388 43,395 44,408 C45,420 48,428 47,440
+                     C46,452 43,460 44,468 L48,472 L55,470
+                     C58,462 60,454 59,442 C58,430 55,422 56,410
+                     C57,398 60,390 59,377 C58,364 55,357 56,343
+                     C57,329 60,320 61,305 C62,290 59,282 60,268
+                     C61,254 64,247 66,235 C68,223 65,215 67,203
+                     C69,191 72,185 74,173 C76,161 73,153 75,143
+                     C77,133 80,127 82,117 C84,107 82,99 84,91
+                     C86,83 89,78 90,70 C91,62 88,58 90,50
+                     C92,42 96,38 93,30 C90,22 86,18 82,14
+                     C78,10 74,9 70,10Z"
+                  fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+            <!-- Puntos activos -->
+            <circle cx="72" cy="60"  r="4" fill="#F5A623" opacity="0.9"/>
+            <circle cx="75" cy="100" r="4" fill="#F5A623" opacity="0.9"/>
+            <circle cx="73" cy="145" r="5" fill="#F5A623"/>
+            <circle cx="70" cy="195" r="4" fill="#F5A623" opacity="0.9"/>
+            <circle cx="68" cy="235" r="4" fill="#F5A623" opacity="0.8"/>
+            <circle cx="66" cy="280" r="4" fill="#F5A623" opacity="0.8"/>
+            <circle cx="64" cy="330" r="3" fill="#F5A623" opacity="0.7"/>
+            <circle cx="62" cy="380" r="3" fill="#F5A623" opacity="0.6"/>
+            <circle cx="60" cy="425" r="3" fill="#F5A623" opacity="0.5"/>
+          </svg>
+
+          <div class="hero__stats-row">
+            <div class="hero__stat">
+              <span class="hero__stat-number">110+</span>
+              <span class="hero__stat-label">Municipios</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number">15</span>
+              <span class="hero__stat-label">Regiones</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number">30%</span>
+              <span class="hero__stat-label">Recicla semanal*</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       IMPACTO EN NÚMEROS
+  ═══════════════════════════════════════════════ -->
+  <section class="section section--white impact" aria-labelledby="impacto-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Nuestro impacto</span>
+        <h2 class="section-title" id="impacto-titulo">Números que hacen la diferencia</h2>
+        <p class="section-subtitle">Resultados medibles del sistema de reciclaje más grande de Chile</p>
+      </div>
+
+      <div class="impact__grid">
+        <div class="impact__card fade-in" aria-label="110 municipios en convenio">
+          <span class="impact__icon" aria-hidden="true">🏙️</span>
+          <span class="impact__number" data-count="110+">110+</span>
+          <span class="impact__label">Municipios en convenio<br><small>de Arica a Punta Arenas</small></span>
+        </div>
+        <div class="impact__card fade-in fade-in-d1" aria-label="Más de 1000 empresas socias">
+          <span class="impact__icon" aria-hidden="true">🏢</span>
+          <span class="impact__number" data-count="1000+">1.000+</span>
+          <span class="impact__label">Empresas socias<br><small>Productores comprometidos</small></span>
+        </div>
+        <div class="impact__card fade-in fade-in-d2" aria-label="30% de chilenos recicla semanalmente">
+          <span class="impact__icon" aria-hidden="true">♻️</span>
+          <span class="impact__number" data-count="30%">30%</span>
+          <span class="impact__label">de chilenos recicla<br><small>semanalmente (2025)</small></span>
+        </div>
+        <div class="impact__card fade-in fade-in-d3" aria-label="Calificada entre las mejores marcas en circularidad">
+          <span class="impact__icon" aria-hidden="true">🏆</span>
+          <span class="impact__number">Top 3</span>
+          <span class="impact__label">Marca en circularidad<br><small>Estudio Cadem 2025</small></span>
+        </div>
+      </div>
+
+      <p class="impact__source">
+        * Fuente: <a href="/barometro-del-reciclaje/">Barómetro del Reciclaje ReSimple 2025</a> —
+        primer estudio anual sobre hábitos de reciclaje en Chile.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SEGMENTACIÓN POR AUDIENCIA
+  ═══════════════════════════════════════════════ -->
+  <section class="section audience" aria-labelledby="audiencias-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">¿Cómo podemos ayudarte?</span>
+        <h2 class="section-title" id="audiencias-titulo">ReSimple es para todos</h2>
+        <p class="section-subtitle">
+          Ciudadanos, empresas, municipios, gestores y recicladores tienen su propio espacio en ReSimple.
+        </p>
+      </div>
+
+      <div class="audience__grid">
+        <a href="/para-ti/ciudadanos/" class="audience__card audience__card--citizen fade-in"
+           aria-label="ReSimple para ciudadanos">
+          <span class="audience__icon" aria-hidden="true">🏠</span>
+          <h3 class="audience__title">Ciudadanos</h3>
+          <p class="audience__desc">
+            Descubre dónde reciclar cerca de tu casa, descarga la app con Scar Lata
+            y conoce qué envases puedes reciclar.
+          </p>
+          <span class="audience__cta">Quiero reciclar</span>
+        </a>
+
+        <a href="https://empresas.resimple.cl" class="audience__card audience__card--empresa fade-in fade-in-d1"
+           aria-label="ReSimple para empresas" data-track="empresa_portal_click" rel="noopener">
+          <span class="audience__icon" aria-hidden="true">🏢</span>
+          <h3 class="audience__title">Empresas</h3>
+          <p class="audience__desc">
+            Cumple la Ley REP de forma simple. Únete a más de 1.000 empresas socias
+            y accede al portal de compliance.
+          </p>
+          <span class="audience__cta">Cumple la Ley REP</span>
+        </a>
+
+        <a href="/para-ti/municipios/" class="audience__card audience__card--municipio fade-in fade-in-d2"
+           aria-label="ReSimple para municipios">
+          <span class="audience__icon" aria-hidden="true">🏛️</span>
+          <h3 class="audience__title">Municipios</h3>
+          <p class="audience__desc">
+            Suma tu comuna al sistema. Recibirás camiones de recolección,
+            puntos limpios y apoyo técnico sin costo.
+          </p>
+          <span class="audience__cta">Sumar mi municipio</span>
+        </a>
+
+        <a href="https://gestores.resimple.cl" class="audience__card audience__card--gestor fade-in fade-in-d3"
+           aria-label="ReSimple para gestores" data-track="gestor_portal_click" rel="noopener">
+          <span class="audience__icon" aria-hidden="true">🚛</span>
+          <h3 class="audience__title">Gestores</h3>
+          <p class="audience__desc">
+            Participa en licitaciones de recolección y tratamiento.
+            Certifícate como gestor habilitado Ley REP.
+          </p>
+          <span class="audience__cta">Ver licitaciones</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CÓMO FUNCIONA — HowTo
+  ═══════════════════════════════════════════════ -->
+  <section class="section howto" aria-labelledby="howto-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Así de simple</span>
+        <h2 class="section-title" id="howto-titulo">Reciclar con ReSimple es fácil</h2>
+        <p class="section-subtitle">Tres pasos para que tus envases lleguen a una segunda vida</p>
+      </div>
+
+      <div class="howto__grid" role="list" aria-label="Pasos para reciclar">
+        <article class="howto__step fade-in" role="listitem">
+          <div class="howto__number" aria-label="Paso 1">1</div>
+          <div class="howto__step-icon" aria-hidden="true">🧼</div>
+          <h3 class="howto__step-title">Limpia, seca y aplasta</h3>
+          <p class="howto__step-desc">
+            Enjuaga tus envases para eliminar residuos de comida, sécalos bien
+            y aplástalos para ahorrar espacio. ¡Así evitas contaminar el lote!
+          </p>
+        </article>
+
+        <article class="howto__step fade-in fade-in-d1" role="listitem">
+          <div class="howto__number" aria-label="Paso 2">2</div>
+          <div class="howto__step-icon" aria-hidden="true">♻️</div>
+          <h3 class="howto__step-title">Deposita en el punto</h3>
+          <p class="howto__step-desc">
+            Lleva tus envases al <strong>punto verde</strong> o <strong>punto limpio</strong>
+            más cercano, o espera el camión de recolección selectiva en tu barrio.
+          </p>
+        </article>
+
+        <article class="howto__step fade-in fade-in-d2" role="listitem">
+          <div class="howto__number" aria-label="Paso 3">3</div>
+          <div class="howto__step-icon" aria-hidden="true">🌱</div>
+          <h3 class="howto__step-title">ReSimple se encarga del resto</h3>
+          <p class="howto__step-desc">
+            Clasificamos, transportamos y coordinamos el reciclaje con gestores
+            certificados. Tus envases vuelven a la vida como nueva materia prima.
+          </p>
+        </article>
+      </div>
+
+      <div class="howto__cta">
+        <a href="/reciclaje/que-y-como-reciclar/" class="btn btn-primary btn-lg">
+          Ver qué materiales puedes reciclar →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       RECI CLAN
+  ═══════════════════════════════════════════════ -->
+  <section class="section section--white reciclan" aria-labelledby="reciclan-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Embajadores del reciclaje</span>
+        <h2 class="section-title" id="reciclan-titulo">Conoce al Reci Clan</h2>
+        <p class="section-subtitle">
+          Cada personaje representa un material reciclable y te enseña cómo tratarlo correctamente.
+        </p>
+      </div>
+
+      <div class="reciclan__grid" role="list" aria-label="Personajes del Reci Clan">
+        <article class="reciclan__card" style="--char-color:#F5A623" role="listitem" tabindex="0"
+                 aria-label="Scar Lata — aluminio">
+          <div class="reciclan__tooltip" role="tooltip">Aluminio: latas, aerosoles</div>
+          <div class="reciclan__avatar" aria-hidden="true">🥫</div>
+          <p class="reciclan__name">Scar Lata</p>
+          <p class="reciclan__material">Aluminio</p>
+        </article>
+
+        <article class="reciclan__card" style="--char-color:#2196F3" role="listitem" tabindex="0"
+                 aria-label="Clara Pet — plástico PET">
+          <div class="reciclan__tooltip" role="tooltip">PET: botellas de agua y refresco</div>
+          <div class="reciclan__avatar" aria-hidden="true">🍶</div>
+          <p class="reciclan__name">Clara Pet</p>
+          <p class="reciclan__material">PET Plástico</p>
+        </article>
+
+        <article class="reciclan__card" style="--char-color:#8D6E63" role="listitem" tabindex="0"
+                 aria-label="Oscar Tón — papel y cartón">
+          <div class="reciclan__tooltip" role="tooltip">Papel y cartón: cajas, diarios</div>
+          <div class="reciclan__avatar" aria-hidden="true">📦</div>
+          <p class="reciclan__name">Oscar Tón</p>
+          <p class="reciclan__material">Papel / Cartón</p>
+        </article>
+
+        <article class="reciclan__card" style="--char-color:#9C27B0" role="listitem" tabindex="0"
+                 aria-label="Plastricio — plástico general">
+          <div class="reciclan__tooltip" role="tooltip">Plásticos: envases rígidos y flexibles</div>
+          <div class="reciclan__avatar" aria-hidden="true">🧴</div>
+          <p class="reciclan__name">Plastricio</p>
+          <p class="reciclan__material">Plástico</p>
+        </article>
+
+        <article class="reciclan__card" style="--char-color:#FF7043" role="listitem" tabindex="0"
+                 aria-label="Beto Pak — tetrapak">
+          <div class="reciclan__tooltip" role="tooltip">Tetrapak: jugos, leche, vino</div>
+          <div class="reciclan__avatar" aria-hidden="true">🥤</div>
+          <p class="reciclan__name">Beto Pak</p>
+          <p class="reciclan__material">Tetrapak</p>
+        </article>
+
+        <article class="reciclan__card" style="--char-color:#00BCD4" role="listitem" tabindex="0"
+                 aria-label="Vidri Ana — vidrio">
+          <div class="reciclan__tooltip" role="tooltip">Vidrio: botellas, frascos</div>
+          <div class="reciclan__avatar" aria-hidden="true">🍾</div>
+          <p class="reciclan__name">Vidri Ana</p>
+          <p class="reciclan__material">Vidrio</p>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="/reciclaje/reci-clan/" class="btn btn-secondary">
+          Conoce más sobre el Reci Clan →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       BARÓMETRO DESTACADO
+  ═══════════════════════════════════════════════ -->
+  <section class="barometro-highlight" aria-labelledby="barometro-titulo">
+    <div class="container">
+      <div class="barometro-highlight__inner">
+        <div>
+          <span class="section-label">Nuevo estudio 2025</span>
+          <span class="barometro-highlight__stat" aria-label="30 por ciento">30%</span>
+          <blockquote class="barometro-highlight__quote">
+            "El 30% de los chilenos recicla semanalmente"
+          </blockquote>
+          <p class="barometro-highlight__source">
+            — Barómetro del Reciclaje ReSimple 2025 · Primer estudio anual de reciclaje en Chile
+          </p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+            <a href="/barometro-del-reciclaje/" class="btn btn-white">
+              Ver estudio completo →
+            </a>
+            <a href="/barometro-del-reciclaje/" class="btn btn-outline-white" data-track="barometro_download">
+              📄 Descargar PDF
+            </a>
+          </div>
+        </div>
+
+        <div class="barometro-highlight__visual" aria-label="Datos destacados del Barómetro">
+          <h3 style="color:#fff;font-size:1rem;margin-bottom:1.5rem;opacity:.8;text-transform:uppercase;letter-spacing:.06em;">
+            Hallazgos clave 2025
+          </h3>
+          <div class="barometro-highlight__mini-stats">
+            <div class="barometro-highlight__mini-stat">
+              <span class="barometro-highlight__mini-num" aria-label="68 por ciento">68%</span>
+              <span class="barometro-highlight__mini-label">Conoce algún punto de reciclaje</span>
+            </div>
+            <div class="barometro-highlight__mini-stat">
+              <span class="barometro-highlight__mini-num" aria-label="45 por ciento">45%</span>
+              <span class="barometro-highlight__mini-label">Lo hace por convicción propia</span>
+            </div>
+            <div class="barometro-highlight__mini-stat">
+              <span class="barometro-highlight__mini-num" aria-label="2 de cada 3">2/3</span>
+              <span class="barometro-highlight__mini-label">Mujeres lideran el reciclaje en el hogar</span>
+            </div>
+            <div class="barometro-highlight__mini-stat">
+              <span class="barometro-highlight__mini-num">#1</span>
+              <span class="barometro-highlight__mini-label">Estudio de reciclaje más completo de Chile</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       ÚLTIMAS NOTICIAS
+  ═══════════════════════════════════════════════ -->
+  <section class="section blog-section" aria-labelledby="blog-titulo">
+    <div class="container">
+      <div class="section-header" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+        <div>
+          <span class="section-label">Centro de conocimiento</span>
+          <h2 class="section-title" id="blog-titulo">Últimas noticias y guías</h2>
+        </div>
+        <a href="/conocimiento/" class="btn btn-secondary">Ver todas →</a>
+      </div>
+
+      <div class="blog-section__grid">
+        <a href="/blog/guia-reciclaje-chile/" class="article-card fade-in"
+           aria-label="Guía completa de reciclaje en Chile 2026">
+          <div class="article-card__image" style="background:linear-gradient(135deg,#E5F4ED,#26A85E);" aria-hidden="true">
+            ♻️
+          </div>
+          <div class="article-card__body">
+            <span class="article-card__category">Guía ciudadana</span>
+            <h3 class="article-card__title">Guía completa de reciclaje en Chile 2026: qué, cómo y dónde</h3>
+            <p class="article-card__excerpt">
+              Todo lo que necesitas saber para reciclar correctamente en Chile: materiales aceptados,
+              errores comunes y cómo encontrar el punto más cercano a tu casa.
+            </p>
+            <div class="article-card__meta">
+              <span>📅 Mayo 2026</span>
+              <span>⏱ 8 min lectura</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/ley-rep-empresas-chile/" class="article-card fade-in fade-in-d1"
+           aria-label="Ley REP: todo lo que deben saber las empresas">
+          <div class="article-card__image" style="background:linear-gradient(135deg,#E3F2FD,#2196F3);" aria-hidden="true">
+            🏢
+          </div>
+          <div class="article-card__body">
+            <span class="article-card__category">Ley REP</span>
+            <h3 class="article-card__title">Ley REP 2025: todo lo que deben saber las empresas productoras</h3>
+            <p class="article-card__excerpt">
+              Plazos, metas de recolección, tipos de envases obligados y cómo adherirse a un sistema
+              de gestión colectivo como ReSimple.
+            </p>
+            <div class="article-card__meta">
+              <span>📅 Abril 2026</span>
+              <span>⏱ 12 min lectura</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/barometro-reciclaje-2025-resultados/" class="article-card fade-in fade-in-d2"
+           aria-label="Barómetro del Reciclaje 2025: resultados principales">
+          <div class="article-card__image" style="background:linear-gradient(135deg,#FFF3E0,#F5A623);" aria-hidden="true">
+            📊
+          </div>
+          <div class="article-card__body">
+            <span class="article-card__category">Datos & Investigación</span>
+            <h3 class="article-card__title">Barómetro del Reciclaje 2025: así reciclan los chilenos</h3>
+            <p class="article-card__excerpt">
+              El 30% de los chilenos recicla semanalmente. Te explicamos los resultados principales del
+              primer estudio anual de hábitos de reciclaje de Chile.
+            </p>
+            <div class="article-card__meta">
+              <span>📅 Marzo 2026</span>
+              <span>⏱ 6 min lectura</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       DESCARGA LA APP
+  ═══════════════════════════════════════════════ -->
+  <section class="section app-section" aria-labelledby="app-titulo">
+    <div class="container app-section__inner">
+      <div>
+        <span class="section-label">App ciudadana</span>
+        <h2 class="section-title" id="app-titulo">Recicla con Scar Lata<br>desde tu celular</h2>
+        <p class="section-subtitle">
+          Nuestra app con inteligencia artificial te ayuda a encontrar puntos de reciclaje,
+          identificar materiales y conocer el calendario de recolección en tu barrio.
+        </p>
+
+        <div class="app-section__features" aria-label="Funcionalidades de la app">
+          <div class="app-section__feature">
+            <div class="app-section__feature-icon" aria-hidden="true">📍</div>
+            <div class="app-section__feature-text">
+              <strong>Mapa con geolocalización</strong>
+              <span>Encuentra el punto limpio o punto verde más cercano a ti en tiempo real</span>
+            </div>
+          </div>
+          <div class="app-section__feature">
+            <div class="app-section__feature-icon" aria-hidden="true">🤖</div>
+            <div class="app-section__feature-text">
+              <strong>Scar Lata — tu asistente IA</strong>
+              <span>Pregúntale qué envases puedes reciclar y cómo prepararlos correctamente</span>
+            </div>
+          </div>
+          <div class="app-section__feature">
+            <div class="app-section__feature-icon" aria-hidden="true">🗓️</div>
+            <div class="app-section__feature-text">
+              <strong>Calendario de recolección</strong>
+              <span>Consulta cuándo pasa el camión por tu calle y no te lo pierdas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-section__buttons">
+          <a href="#" class="store-btn" data-track="app_store_click" aria-label="Descargar en App Store">
+            <span class="store-btn__icon" aria-hidden="true">🍎</span>
+            <div class="store-btn__text">
+              <small>Disponible en</small>
+              <strong>App Store</strong>
+            </div>
+          </a>
+          <a href="#" class="store-btn" data-track="play_store_click" aria-label="Descargar en Google Play">
+            <span class="store-btn__icon" aria-hidden="true">▶</span>
+            <div class="store-btn__text">
+              <small>Disponible en</small>
+              <strong>Google Play</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="app-section__qr-side">
+        <div class="qr-placeholder" role="img" aria-label="Código QR para descargar la app de ReSimple">
+          <span class="qr-placeholder__icon" aria-hidden="true">📱</span>
+          <span>Escanea para descargar</span>
+        </div>
+        <p style="font-size:.875rem;color:#4A6B50;text-align:center;max-width:180px;">
+          Apunta tu cámara para descargar la app de ReSimple directamente
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       MAPA DE COMUNAS
+  ═══════════════════════════════════════════════ -->
+  <section class="section section--white map-section" aria-labelledby="mapa-titulo">
+    <div class="container map-section__inner">
+      <div>
+        <span class="section-label">Cobertura nacional</span>
+        <h2 class="section-title" id="mapa-titulo">¿Está tu comuna con ReSimple?</h2>
+        <p class="section-subtitle">
+          Busca tu comuna y descubre qué servicios de reciclaje tienes disponibles.
+        </p>
+
+        <div class="map-section__search" role="search" aria-label="Buscar comuna">
+          <label for="search-comuna" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">
+            Buscar por comuna
+          </label>
+          <input
+            type="search"
+            id="search-comuna"
+            class="map-section__input"
+            placeholder="Escribe tu comuna..."
+            aria-label="Buscar tu comuna"
+            autocomplete="off"
+          >
+          <button class="btn btn-primary" aria-label="Buscar">Buscar</button>
+        </div>
+
+        <div class="map-section__stats" aria-label="Estadísticas de cobertura">
+          <div class="map-section__stat">
+            <span class="map-section__stat-num">110+</span>
+            <span class="map-section__stat-label">Comunas activas</span>
+          </div>
+          <div class="map-section__stat">
+            <span class="map-section__stat-num">15</span>
+            <span class="map-section__stat-label">Regiones</span>
+          </div>
+          <div class="map-section__stat">
+            <span class="map-section__stat-num">500+</span>
+            <span class="map-section__stat-label">Puntos de reciclaje</span>
+          </div>
+        </div>
+
+        <p style="font-size:.8rem;color:#718E77;margin-top:1rem;">
+          ¿Tu municipio aún no está? <a href="/contacto/">Contáctanos</a> para sumarse al sistema.
+        </p>
+      </div>
+
+      <!-- Mapa placeholder -->
+      <div class="map-placeholder" role="img" aria-label="Mapa de Chile con puntos de reciclaje activos">
+        <!-- Puntos de ejemplo con tooltips -->
+        <div class="map-point map-point--clean" style="top:15%;left:45%;"
+             title="Arica — Punto Limpio" aria-label="Arica"></div>
+        <div class="map-point map-point--green" style="top:20%;left:48%;"
+             title="Iquique — Punto Verde" aria-label="Iquique"></div>
+        <div class="map-point map-point--clean" style="top:30%;left:43%;"
+             title="Antofagasta — Punto Limpio" aria-label="Antofagasta"></div>
+        <div class="map-point map-point--green" style="top:42%;left:40%;"
+             title="La Serena — Punto Verde" aria-label="La Serena"></div>
+        <div class="map-point map-point--clean" style="top:52%;left:45%;" style="width:16px;height:16px;"
+             title="Santiago — Múltiples puntos" aria-label="Santiago (RM)"></div>
+        <div class="map-point map-point--green" style="top:55%;left:42%;"
+             title="Valparaíso — Punto Verde" aria-label="Valparaíso"></div>
+        <div class="map-point map-point--clean" style="top:63%;left:43%;"
+             title="Rancagua — Punto Limpio" aria-label="Rancagua"></div>
+        <div class="map-point map-point--green" style="top:70%;left:42%;"
+             title="Talca — Punto Verde" aria-label="Talca"></div>
+        <div class="map-point map-point--clean" style="top:78%;left:42%;"
+             title="Concepción — Punto Limpio" aria-label="Concepción"></div>
+        <div class="map-point map-point--green" style="top:86%;left:40%;"
+             title="Temuco — Punto Verde" aria-label="Temuco"></div>
+
+        <div class="map-legend" role="list" aria-label="Leyenda del mapa">
+          <div class="map-legend__item" role="listitem">
+            <div class="map-legend__dot" style="background:#1D8F4E;" aria-hidden="true"></div>
+            <span>Punto verde</span>
+          </div>
+          <div class="map-legend__item" role="listitem">
+            <div class="map-legend__dot" style="background:#F5A623;" aria-hidden="true"></div>
+            <span>Punto limpio</span>
+          </div>
+        </div>
+
+        <div class="map-overlay-label" aria-hidden="true" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;color:#155F35;font-weight:600;font-size:.875rem;pointer-events:none;">
+          <div style="font-size:2rem;margin-bottom:.5rem;">🗺️</div>
+          Mapa interactivo<br>
+          <small style="font-weight:400;opacity:.7;">Integrado con Google Maps en producción</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__main">
+      <div class="footer__brand">
+        <a href="/" class="footer__logo" aria-label="ReSimple — Inicio">
+          <div class="footer__logo-mark" aria-hidden="true">RS</div>
+          <span class="footer__logo-text">ReSimple</span>
+        </a>
+        <p class="footer__tagline">
+          El primer sistema de gestión colectivo de envases y embalajes de Chile,
+          haciendo el reciclaje simple para todos los chilenos.
+        </p>
+        <nav class="footer__social" aria-label="Redes sociales">
+          <a href="https://instagram.com/resimple.cl" class="footer__social-link" aria-label="Instagram" rel="noopener noreferrer">📸</a>
+          <a href="https://facebook.com/ReSimpleCL" class="footer__social-link" aria-label="Facebook" rel="noopener noreferrer">👤</a>
+          <a href="https://linkedin.com/company/resimple" class="footer__social-link" aria-label="LinkedIn" rel="noopener noreferrer">💼</a>
+          <a href="https://youtube.com/channel/UCjs6L_52SAsdRFZQZhmWW0A" class="footer__social-link" aria-label="YouTube" rel="noopener noreferrer">▶</a>
+        </nav>
+      </div>
+
+      <nav aria-label="Reciclaje ciudadano">
+        <h3 class="footer__col-title">Para ciudadanos</h3>
+        <ul class="footer__links">
+          <li><a href="/reciclaje/" class="footer__link">Cómo reciclar</a></li>
+          <li><a href="/reciclaje/que-y-como-reciclar/" class="footer__link">Qué reciclar</a></li>
+          <li><a href="/encuentra-tu-punto-de-reciclaje/" class="footer__link">Encuentra tu punto</a></li>
+          <li><a href="/app-ciudadana/" class="footer__link">App ciudadana</a></li>
+          <li><a href="/reciclaje/reci-clan/" class="footer__link">Reci Clan</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Para empresas y socios">
+        <h3 class="footer__col-title">Para empresas</h3>
+        <ul class="footer__links">
+          <li><a href="/ley-rep/" class="footer__link">¿Qué es la Ley REP?</a></li>
+          <li><a href="https://empresas.resimple.cl" class="footer__link" rel="noopener">Portal empresas</a></li>
+          <li><a href="/para-ti/municipios/" class="footer__link">Para municipios</a></li>
+          <li><a href="https://gestores.resimple.cl" class="footer__link" rel="noopener">Portal gestores</a></li>
+          <li><a href="/licitaciones/" class="footer__link">Licitaciones</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Conocimiento y datos">
+        <h3 class="footer__col-title">Conocimiento</h3>
+        <ul class="footer__links">
+          <li><a href="/conocimiento/" class="footer__link">Blog y noticias</a></li>
+          <li><a href="/barometro-del-reciclaje/" class="footer__link">Barómetro 2025</a></li>
+          <li><a href="/conocimiento/estudios/" class="footer__link">Estudios</a></li>
+          <li><a href="/conocimiento/guias/" class="footer__link">Guías descargables</a></li>
+          <li><a href="/conocimiento/preguntas-frecuentes/" class="footer__link">Preguntas frecuentes</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="ReSimple corporativo">
+        <h3 class="footer__col-title">ReSimple</h3>
+        <ul class="footer__links">
+          <li><a href="/quienes-somos/" class="footer__link">Quiénes somos</a></li>
+          <li><a href="/quienes-somos/equipo/" class="footer__link">Equipo y directorio</a></li>
+          <li><a href="/quienes-somos/memorias/" class="footer__link">Memorias anuales</a></li>
+          <li><a href="/quienes-somos/trabaja-con-nosotros/" class="footer__link">Trabaja con nosotros</a></li>
+          <li><a href="/contacto/" class="footer__link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__bottom-text">
+        © 2026 ReSimple — Corporación sin fines de lucro | RUT: XX.XXX.XXX-X |
+        <a href="mailto:info@resimple.cl" style="color:rgba(255,255,255,.4);">info@resimple.cl</a>
+      </p>
+      <nav class="footer__bottom-links" aria-label="Políticas legales">
+        <a href="/privacidad/" class="footer__bottom-link">Privacidad</a>
+        <a href="/terminos/" class="footer__bottom-link">Términos</a>
+        <a href="/cookies/" class="footer__bottom-link">Cookies</a>
+        <a href="/compliance/" class="footer__bottom-link">Compliance</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Google Tag Manager / GA4 (stub) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX', {
+    page_title: document.title,
+    page_location: window.location.href
+  });
+</script>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

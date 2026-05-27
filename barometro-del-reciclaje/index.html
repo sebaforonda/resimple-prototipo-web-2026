@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barómetro del Reciclaje Chile 2025 — Resultados y datos | ReSimple</title>
+  <meta name="description" content="El 30% de los chilenos recicla semanalmente. Descarga el primer estudio anual de hábitos de reciclaje en Chile: Barómetro del Reciclaje ReSimple 2025. Datos por región, material y perfil socioeconómico.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://resimple.cl/barometro-del-reciclaje/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://resimple.cl/barometro-del-reciclaje/">
+  <meta property="og:title" content="Barómetro del Reciclaje Chile 2025 — Datos y resultados | ReSimple">
+  <meta property="og:description" content="30% de chilenos recicla semanalmente. Primer estudio nacional de hábitos de reciclaje: datos por región, material, edad y perfil socioeconómico.">
+  <meta property="og:image" content="https://resimple.cl/og-barometro.jpg">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="ReSimple">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@resimplecl">
+  <meta name="twitter:title" content="Barómetro del Reciclaje Chile 2025 | ReSimple">
+  <meta name="twitter:description" content="30% de chilenos recicla semanalmente. Descarga el estudio completo con datos por región, material y perfil demográfico.">
+  <meta name="twitter:image" content="https://resimple.cl/og-barometro.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
+
+  <!-- Schema: Dataset + Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Dataset",
+        "@id": "https://resimple.cl/barometro-del-reciclaje/#dataset",
+        "name": "Barómetro del Reciclaje en Chile 2025",
+        "description": "Estudio anual sobre hábitos, actitudes y tasas de reciclaje en Chile. Primer estudio de su tipo publicado por ReSimple. Incluye datos por región, perfil socioeconómico, edad y tipo de material reciclado.",
+        "url": "https://resimple.cl/barometro-del-reciclaje/",
+        "creator": {
+          "@type": "Organization",
+          "name": "ReSimple",
+          "url": "https://resimple.cl"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ReSimple"
+        },
+        "datePublished": "2025-03-01",
+        "dateModified": "2025-03-01",
+        "version": "2025",
+        "keywords": ["reciclaje Chile", "hábitos reciclaje", "tasa reciclaje", "Ley REP", "economía circular", "residuos sólidos"],
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Chile",
+          "geo": { "@type": "GeoShape", "name": "República de Chile" }
+        },
+        "temporalCoverage": "2025",
+        "measurementTechnique": "Encuesta presencial y online representativa a nivel nacional, n=2.500",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "variableMeasured": [
+          "Frecuencia de reciclaje",
+          "Materiales reciclados",
+          "Motivaciones para reciclar",
+          "Barreras al reciclaje",
+          "Conocimiento de puntos de reciclaje"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://resimple.cl/" },
+          { "@type": "ListItem", "position": 2, "name": "Conocimiento", "item": "https://resimple.cl/conocimiento/" },
+          { "@type": "ListItem", "position": 3, "name": "Barómetro del Reciclaje 2025", "item": "https://resimple.cl/barometro-del-reciclaje/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .baro-hero { background: linear-gradient(135deg, #0D3D22 0%, #155F35 60%, #1D8F4E 100%); }
+    .baro-hero__badge { display: inline-flex; align-items: center; gap: .5rem; background: rgba(245,166,35,.2); border: 1px solid rgba(245,166,35,.4); border-radius: var(--rfull); padding: .4rem 1rem; font-size: var(--fsm); font-weight: 700; color: var(--color-aluminum); margin-bottom: 1.5rem; }
+    .baro-stat-hero { font-size: clamp(4rem,12vw,8rem); font-weight: 900; color: var(--color-aluminum); line-height: 1; letter-spacing: -.04em; display: block; margin-bottom: .5rem; }
+    .baro-stat-desc { font-size: clamp(1.125rem,3vw,1.5rem); color: rgba(255,255,255,.9); font-weight: 500; max-width: 560px; margin-bottom: 2rem; }
+    .baro-meta { display: flex; gap: 2rem; flex-wrap: wrap; font-size: var(--fsm); color: rgba(255,255,255,.6); }
+    .baro-meta strong { color: rgba(255,255,255,.9); }
+
+    .methodology { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--rlg); padding: 2rem; }
+    .methodology__title { font-size: var(--fxl); font-weight: 700; margin-bottom: 1rem; }
+    .methodology__grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; margin-top: 1.5rem; }
+    .methodology__item { padding: 1.25rem; background: var(--color-bg); border-radius: var(--rmd); border: 1px solid var(--color-border); }
+    .methodology__item strong { display: block; font-size: var(--fsm); font-weight: 700; margin-bottom: .25rem; }
+    .methodology__item span { font-size: var(--fxs); color: var(--color-muted); }
+    .methodology__item .num { font-size: var(--f2xl); font-weight: 800; color: var(--color-primary); display: block; line-height: 1; margin-bottom: .25rem; }
+
+    .citation-box { background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--rlg); padding: 1.5rem; }
+    .citation-box__title { font-size: var(--fsm); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); margin-bottom: .75rem; }
+    .citation-box__text { font-size: var(--fsm); color: var(--color-muted); font-style: italic; background: var(--color-white); border-radius: var(--rmd); padding: 1rem; border: 1px solid var(--color-border); font-family: Georgia,serif; line-height: 1.7; }
+    .citation-box__copy { margin-top: .75rem; font-size: var(--fxs); }
+
+    .download-cta { background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary-pale)); border: 2px solid var(--color-primary); border-radius: var(--rxl); padding: 3rem; text-align: center; }
+    .download-cta__icon { font-size: 3rem; margin-bottom: 1rem; }
+    .download-cta__title { font-size: var(--f2xl); font-weight: 700; margin-bottom: .75rem; color: var(--color-primary-dark); }
+    .download-cta__subtitle { color: var(--color-muted); margin-bottom: 2rem; }
+    .download-cta__actions { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+
+    .region-table { width: 100%; border-collapse: collapse; font-size: var(--fsm); }
+    .region-table th { background: var(--color-primary); color: #fff; padding: .75rem 1rem; text-align: left; font-weight: 600; }
+    .region-table td { padding: .75rem 1rem; border-bottom: 1px solid var(--color-border); }
+    .region-table tr:hover td { background: var(--color-primary-pale); }
+    .region-bar { height: 8px; background: var(--color-border); border-radius: 4px; overflow: hidden; min-width: 100px; }
+    .region-bar__fill { height: 100%; background: var(--color-primary); border-radius: 4px; transition: width .8s ease; }
+
+    @media (max-width: 768px) {
+      .methodology__grid { grid-template-columns: 1fr 1fr; }
+      .baro-meta { flex-direction: column; gap: .75rem; }
+    }
+    @media (max-width: 480px) {
+      .methodology__grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+<header role="banner">
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container navbar__inner">
+      <a href="/" class="navbar__logo" aria-label="ReSimple — Inicio">
+        <div class="navbar__logo-mark" aria-hidden="true">RS</div>
+        <span class="navbar__logo-text">ReSimple</span>
+      </a>
+      <ul class="navbar__nav" role="list">
+        <li><a href="/quienes-somos/" class="navbar__link">Quiénes somos</a></li>
+        <li><a href="/ley-rep/" class="navbar__link">Ley REP</a></li>
+        <li><a href="/reciclaje/" class="navbar__link">Reciclaje</a></li>
+        <li><a href="/para-ti/" class="navbar__link">Para ti</a></li>
+        <li><a href="/conocimiento/" class="navbar__link active" aria-current="page">Conocimiento</a></li>
+        <li><a href="/licitaciones/" class="navbar__link">Licitaciones</a></li>
+      </ul>
+      <div class="navbar__cta">
+        <a href="/app-ciudadana/" class="btn btn-primary btn-sm">📱 Descarga la App</a>
+      </div>
+      <button class="navbar__hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="navbar__mobile" aria-label="Menú móvil">
+      <a href="/" class="navbar__link">Inicio</a>
+      <a href="/ley-rep/" class="navbar__link">Ley REP</a>
+      <a href="/conocimiento/" class="navbar__link">Conocimiento</a>
+      <a href="/barometro-del-reciclaje/" class="navbar__link active">Barómetro 2025</a>
+      <a href="/app-ciudadana/" class="btn btn-primary">📱 Descarga la App</a>
+    </nav>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <!-- HERO BARÓMETRO -->
+  <section class="page-hero baro-hero" aria-labelledby="barometro-titulo">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <span class="breadcrumb__item"><a href="/">Inicio</a></span>
+        <span class="breadcrumb__sep" aria-hidden="true">/</span>
+        <span class="breadcrumb__item"><a href="/conocimiento/">Conocimiento</a></span>
+        <span class="breadcrumb__sep" aria-hidden="true">/</span>
+        <span class="breadcrumb__item breadcrumb__current" aria-current="page">Barómetro 2025</span>
+      </nav>
+
+      <div class="baro-hero__badge" aria-label="Primer estudio de su tipo en Chile">
+        📊 Primer estudio anual de reciclaje · Chile 2025
+      </div>
+
+      <h1 class="page-hero__title" id="barometro-titulo">Barómetro del Reciclaje<br>en Chile 2025</h1>
+
+      <span class="baro-stat-hero" aria-label="30 por ciento">30%</span>
+      <p class="baro-stat-desc">
+        de los chilenos recicla semanalmente —
+        el dato más importante del primer estudio nacional de hábitos de reciclaje.
+      </p>
+
+      <div class="baro-meta" aria-label="Metadatos del estudio">
+        <span><strong>Publicado:</strong> Marzo 2025</span>
+        <span><strong>Muestra:</strong> 2.500 encuestados</span>
+        <span><strong>Cobertura:</strong> 15 regiones de Chile</span>
+        <span><strong>Metodología:</strong> Presencial + Online</span>
+      </div>
+
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;">
+        <a href="#descarga" class="btn btn-white btn-lg" data-track="barometro_download">
+          📄 Descargar informe PDF
+        </a>
+        <a href="#datos" class="btn btn-outline-white btn-lg">
+          Ver resultados →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALLAZGOS CLAVE -->
+  <section class="section section--white" id="datos" aria-labelledby="hallazgos-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Resultados 2025</span>
+        <h2 class="section-title" id="hallazgos-titulo">Hallazgos clave</h2>
+        <p class="section-subtitle">
+          Los datos más relevantes del primer Barómetro del Reciclaje en Chile.
+        </p>
+      </div>
+
+      <div class="findings-grid">
+        <div class="finding-card fade-in" style="border-top-color:var(--color-primary);">
+          <span class="finding-card__number" aria-label="30 por ciento">30%</span>
+          <p class="finding-card__text">
+            de los chilenos recicla al menos una vez a la semana de forma habitual,
+            versus el 18% registrado en estudios previos de 2021.
+          </p>
+        </div>
+        <div class="finding-card fade-in fade-in-d1" style="border-top-color:var(--color-pet);">
+          <span class="finding-card__number" aria-label="68 por ciento">68%</span>
+          <p class="finding-card__text">
+            conoce al menos un punto de reciclaje cercano a su domicilio,
+            pero solo el 44% lo utiliza regularmente.
+          </p>
+        </div>
+        <div class="finding-card fade-in fade-in-d2" style="border-top-color:var(--color-aluminum);">
+          <span class="finding-card__number" aria-label="45 por ciento">45%</span>
+          <p class="finding-card__text">
+            afirma reciclar por convicción propia y conciencia ambiental,
+            por encima de la obligación o incentivos económicos.
+          </p>
+        </div>
+        <div class="finding-card fade-in fade-in-d3" style="border-top-color:var(--color-glass);">
+          <span class="finding-card__number" aria-label="2 de cada 3">2/3</span>
+          <p class="finding-card__text">
+            de las personas que reciclan en el hogar son mujeres.
+            La brecha de género en comportamiento ambiental sigue siendo significativa.
+          </p>
+        </div>
+        <div class="finding-card fade-in fade-in-d4" style="border-top-color:var(--color-paper);">
+          <span class="finding-card__number" aria-label="62 por ciento">62%</span>
+          <p class="finding-card__text">
+            menciona la "falta de puntos de reciclaje cercanos" como la principal barrera.
+            La distancia importa más que la motivación.
+          </p>
+        </div>
+        <div class="finding-card fade-in" style="border-top-color:var(--color-plastic);">
+          <span class="finding-card__number" aria-label="número 1">N°1</span>
+          <p class="finding-card__text">
+            el plástico PET (botellas) es el material más reciclado en Chile,
+            seguido por el papel/cartón y el vidrio.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUALIZACIONES DE DATOS -->
+  <section class="section section--white" aria-labelledby="charts-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Visualización de datos</span>
+        <h2 class="section-title" id="charts-titulo">Los datos en detalle</h2>
+      </div>
+
+      <div class="charts-grid">
+        <!-- Chart 1: Frecuencia de reciclaje -->
+        <div class="chart-card fade-in">
+          <h3 class="chart-card__title">Frecuencia de reciclaje</h3>
+          <p class="chart-card__subtitle">¿Con qué frecuencia reciclas? (% de encuestados)</p>
+          <div class="chart-canvas-wrap">
+            <canvas id="chart-frecuencia" role="img" aria-label="Gráfico de frecuencia de reciclaje en Chile 2025"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 2: Materiales más reciclados -->
+        <div class="chart-card fade-in fade-in-d1">
+          <h3 class="chart-card__title">Materiales más reciclados</h3>
+          <p class="chart-card__subtitle">¿Qué material reciclas con más frecuencia? (múltiple respuesta)</p>
+          <div class="chart-canvas-wrap">
+            <canvas id="chart-materiales" role="img" aria-label="Gráfico de materiales más reciclados en Chile 2025"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 3: Evolución histórica -->
+        <div class="chart-card fade-in">
+          <h3 class="chart-card__title">Evolución del reciclaje en Chile</h3>
+          <p class="chart-card__subtitle">% de chilenos que recicla semanalmente (serie histórica)</p>
+          <div class="chart-canvas-wrap">
+            <canvas id="chart-evolucion" role="img" aria-label="Gráfico de evolución del reciclaje en Chile 2018-2025"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 4: Barreras -->
+        <div class="chart-card fade-in fade-in-d1">
+          <h3 class="chart-card__title">Barreras al reciclaje</h3>
+          <p class="chart-card__subtitle">¿Por qué no reciclas más? (múltiple respuesta, no recicladores)</p>
+          <div class="chart-canvas-wrap">
+            <canvas id="chart-barreras" role="img" aria-label="Gráfico de barreras al reciclaje en Chile 2025"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATOS POR REGIÓN -->
+  <section class="section section--green-light" aria-labelledby="regiones-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Análisis territorial</span>
+        <h2 class="section-title" id="regiones-titulo">Reciclaje por región</h2>
+        <p class="section-subtitle">
+          Las tasas de reciclaje varían significativamente según la región. La disponibilidad
+          de infraestructura explica gran parte de las diferencias.
+        </p>
+      </div>
+
+      <div style="background:var(--color-white);border-radius:var(--rxl);overflow:hidden;border:1px solid var(--color-border);">
+        <table class="region-table" aria-label="Tasas de reciclaje por región de Chile">
+          <caption style="padding:1rem 1.5rem;text-align:left;font-size:var(--fsm);color:var(--color-muted);border-bottom:1px solid var(--color-border);">
+            Porcentaje de encuestados que recicla semanalmente por región. Fuente: Barómetro del Reciclaje ReSimple 2025.
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Región</th>
+              <th scope="col">% que recicla semanalmente</th>
+              <th scope="col" aria-label="Barra de progreso"></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Metropolitana (Santiago)</td>
+              <td><strong>38%</strong></td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:76%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Valparaíso</td>
+              <td>35%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:70%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Biobío</td>
+              <td>33%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:66%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>La Araucanía</td>
+              <td>29%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:58%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Los Lagos</td>
+              <td>28%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:56%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Coquimbo</td>
+              <td>26%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:52%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Antofagasta</td>
+              <td>24%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:48%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Tarapacá</td>
+              <td>21%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:42%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Los Ríos</td>
+              <td>31%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:62%;" role="presentation"></div></div></td>
+            </tr>
+            <tr>
+              <td>Magallanes</td>
+              <td>19%</td>
+              <td><div class="region-bar"><div class="region-bar__fill" style="width:38%;" role="presentation"></div></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:var(--fxs);color:var(--color-muted);margin-top:1rem;text-align:center;">
+        RM lidera por mayor densidad de puntos de reciclaje. Magallanes muestra el mayor potencial de crecimiento con la expansión del servicio.
+      </p>
+    </div>
+  </section>
+
+  <!-- METODOLOGÍA -->
+  <section class="section section--white" aria-labelledby="metodologia-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Rigor científico</span>
+        <h2 class="section-title" id="metodologia-titulo">Metodología del estudio</h2>
+        <p class="section-subtitle">
+          El Barómetro del Reciclaje es un estudio anual diseñado para ser la referencia
+          de datos de reciclaje en Chile para investigadores, medios y tomadores de decisión.
+        </p>
+      </div>
+
+      <div class="methodology" aria-label="Ficha técnica del estudio">
+        <h3 class="methodology__title">Ficha técnica — Barómetro del Reciclaje Chile 2025</h3>
+        <p style="color:var(--color-muted);font-size:var(--fsm);">
+          Estudio diseñado y financiado por ReSimple. Trabajo de campo ejecutado por empresa de investigación
+          de mercado independiente. Los datos son representativos de la población chilena mayor de 18 años.
+        </p>
+        <div class="methodology__grid">
+          <div class="methodology__item">
+            <span class="num">2.500</span>
+            <strong>Encuestados</strong>
+            <span>Muestra representativa nacional</span>
+          </div>
+          <div class="methodology__item">
+            <span class="num">15</span>
+            <strong>Regiones</strong>
+            <span>Cobertura nacional completa</span>
+          </div>
+          <div class="methodology__item">
+            <span class="num">±2%</span>
+            <strong>Margen de error</strong>
+            <span>Con 95% de nivel de confianza</span>
+          </div>
+          <div class="methodology__item">
+            <span class="num">45</span>
+            <strong>Preguntas</strong>
+            <span>Encuesta mixta (online + presencial)</span>
+          </div>
+          <div class="methodology__item">
+            <strong>Periodo de campo</strong>
+            <span>Enero — Febrero 2025</span>
+          </div>
+          <div class="methodology__item">
+            <strong>Segmentación</strong>
+            <span>Edad, género, región, GSE, tipo de vivienda</span>
+          </div>
+          <div class="methodology__item">
+            <strong>Instrumento</strong>
+            <span>Cuestionario estructurado, mixto</span>
+          </div>
+          <div class="methodology__item">
+            <strong>Publicación</strong>
+            <span>Marzo 2025 · Anual</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESCARGA -->
+  <section class="section section--sm" id="descarga" aria-labelledby="descarga-titulo">
+    <div class="container">
+      <div class="download-cta">
+        <div class="download-cta__icon" aria-hidden="true">📊</div>
+        <h2 class="download-cta__title" id="descarga-titulo">
+          Descarga el informe completo
+        </h2>
+        <p class="download-cta__subtitle">
+          El PDF incluye todos los datos desagregados por región, edad, género, nivel socioeconómico
+          y tipo de material. Más de 80 páginas con gráficos, cruces estadísticos y análisis interpretativo.
+          Libre descarga con atribución.
+        </p>
+        <div class="download-cta__actions">
+          <a href="/barometro-2025.pdf" class="btn btn-primary btn-lg" data-track="barometro_download"
+             aria-label="Descargar PDF Barómetro del Reciclaje 2025">
+            📄 Descargar PDF gratuito (12MB)
+          </a>
+          <a href="/barometro-del-reciclaje/datos/" class="btn btn-secondary btn-lg"
+             aria-label="Acceder a los datos abiertos del estudio">
+            📈 Datos abiertos (Excel)
+          </a>
+        </div>
+        <p style="font-size:var(--fxs);color:var(--color-muted);margin-top:1.5rem;">
+          Licencia <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a> —
+          libre uso con atribución a ReSimple.
+        </p>
+      </div>
+
+      <!-- Cómo citar -->
+      <div class="citation-box" style="margin-top:2rem;" aria-labelledby="citar-titulo">
+        <h3 class="citation-box__title" id="citar-titulo">¿Cómo citar este estudio?</h3>
+        <div class="citation-box__text" id="citation-text" role="textbox" aria-readonly="true">
+          ReSimple (2025). <em>Barómetro del Reciclaje en Chile 2025</em>. Santiago: Corporación ReSimple.
+          Disponible en: https://resimple.cl/barometro-del-reciclaje/ [Consultado: <span id="fecha-acceso"></span>].
+        </div>
+        <p class="citation-box__copy">
+          <button onclick="copyCitation()" style="background:none;border:none;color:var(--color-primary);font-weight:600;cursor:pointer;font-size:var(--fsm);font-family:var(--font);padding:0;" aria-label="Copiar cita al portapapeles">
+            📋 Copiar cita
+          </button>
+          &nbsp;·&nbsp;
+          <a href="/barometro-2025.bib" style="font-size:var(--fsm);">Descargar .BIB (BibTeX)</a>
+          &nbsp;·&nbsp;
+          <a href="/barometro-2025.ris" style="font-size:var(--fsm);">Descargar .RIS (EndNote)</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRENSA Y MEDIOS -->
+  <section class="section section--sm section--white" aria-labelledby="prensa-titulo">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">Prensa y medios</span>
+        <h2 class="section-title" id="prensa-titulo">El Barómetro en los medios</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:900px;margin-inline:auto;">
+        <div style="background:var(--color-bg);border-radius:var(--rlg);padding:1.5rem;border:1px solid var(--color-border);">
+          <p style="font-size:var(--fxs);color:var(--color-muted);margin-bottom:.5rem;">El Mercurio · Marzo 2025</p>
+          <p style="font-size:var(--fsm);font-weight:600;">"Chile duplica tasa de reciclaje en cuatro años según primer barómetro nacional"</p>
+        </div>
+        <div style="background:var(--color-bg);border-radius:var(--rlg);padding:1.5rem;border:1px solid var(--color-border);">
+          <p style="font-size:var(--fxs);color:var(--color-muted);margin-bottom:.5rem;">La Tercera · Marzo 2025</p>
+          <p style="font-size:var(--fsm);font-weight:600;">"30% de los chilenos recicla a la semana: qué hay detrás del cambio de hábitos"</p>
+        </div>
+        <div style="background:var(--color-bg);border-radius:var(--rlg);padding:1.5rem;border:1px solid var(--color-border);">
+          <p style="font-size:var(--fxs);color:var(--color-muted);margin-bottom:.5rem;">CNN Chile · Marzo 2025</p>
+          <p style="font-size:var(--fsm);font-weight:600;">"ReSimple presenta primer estudio nacional sobre hábitos de reciclaje"</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <a href="/contacto/?asunto=prensa" class="btn btn-secondary">
+          📰 Solicitar entrevista o datos adicionales →
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__main">
+      <div>
+        <a href="/" class="footer__logo" aria-label="ReSimple">
+          <div class="footer__logo-mark" aria-hidden="true">RS</div>
+          <span class="footer__logo-text">ReSimple</span>
+        </a>
+        <p class="footer__tagline">1er GRANSIC de envases y embalajes de Chile.</p>
+        <nav class="footer__social" aria-label="Redes sociales">
+          <a href="#" class="footer__social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn">💼</a>
+          <a href="#" class="footer__social-link" aria-label="YouTube">▶</a>
+        </nav>
+      </div>
+      <nav aria-label="Datos e investigación">
+        <h3 class="footer__col-title">Datos</h3>
+        <ul class="footer__links">
+          <li><a href="/barometro-del-reciclaje/" class="footer__link">Barómetro 2025</a></li>
+          <li><a href="/conocimiento/estudios/" class="footer__link">Más estudios</a></li>
+          <li><a href="/conocimiento/" class="footer__link">Blog</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ley REP">
+        <h3 class="footer__col-title">Ley REP</h3>
+        <ul class="footer__links">
+          <li><a href="/ley-rep/" class="footer__link">¿Qué es la Ley REP?</a></li>
+          <li><a href="https://empresas.resimple.cl" class="footer__link">Portal Empresas</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Reciclaje">
+        <h3 class="footer__col-title">Reciclaje</h3>
+        <ul class="footer__links">
+          <li><a href="/reciclaje/" class="footer__link">Cómo reciclar</a></li>
+          <li><a href="/app-ciudadana/" class="footer__link">App ciudadana</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="ReSimple">
+        <h3 class="footer__col-title">ReSimple</h3>
+        <ul class="footer__links">
+          <li><a href="/quienes-somos/" class="footer__link">Quiénes somos</a></li>
+          <li><a href="/contacto/" class="footer__link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__bottom-text">© 2026 ReSimple — Corporación sin fines de lucro</p>
+      <nav class="footer__bottom-links" aria-label="Políticas">
+        <a href="/privacidad/" class="footer__bottom-link">Privacidad</a>
+        <a href="/terminos/" class="footer__bottom-link">Términos</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Fecha actual para la cita
+document.getElementById('fecha-acceso').textContent =
+  new Date().toLocaleDateString('es-CL', { year:'numeric', month:'long', day:'numeric' });
+
+function copyCitation() {
+  const text = document.getElementById('citation-text').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    alert('¡Cita copiada al portapapeles!');
+  });
+}
+
+// Inicializar Charts después de cargar la página
+document.addEventListener('DOMContentLoaded', () => {
+  const primaryGreen = '#1D8F4E';
+  const lightGreen = '#E5F4ED';
+  const dark = '#0D3D22';
+  const aluminum = '#F5A623';
+  const pet = '#2196F3';
+  const glass = '#00BCD4';
+  const paper = '#8D6E63';
+  const plastic = '#9C27B0';
+
+  const baseOpts = {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { position: 'bottom', labels: { font: { family: 'Inter', size: 12 }, boxWidth: 14, padding: 16 } }
+    }
+  };
+
+  // Chart 1: Frecuencia
+  const ctxFrec = document.getElementById('chart-frecuencia');
+  if (ctxFrec) {
+    new Chart(ctxFrec, {
+      type: 'doughnut',
+      data: {
+        labels: ['Semanalmente', 'Mensualmente', 'Ocasionalmente', 'Nunca'],
+        datasets: [{
+          data: [30, 25, 28, 17],
+          backgroundColor: [primaryGreen, aluminum, pet, '#E0EDE1'],
+          borderWidth: 2,
+          borderColor: '#fff'
+        }]
+      },
+      options: {
+        ...baseOpts,
+        plugins: {
+          ...baseOpts.plugins,
+          tooltip: {
+            callbacks: {
+              label: (ctx) => ` ${ctx.label}: ${ctx.parsed}%`
+            }
+          }
+        }
+      }
+    });
+  }
+
+  // Chart 2: Materiales
+  const ctxMat = document.getElementById('chart-materiales');
+  if (ctxMat) {
+    new Chart(ctxMat, {
+      type: 'bar',
+      data: {
+        labels: ['PET Plástico', 'Papel/Cartón', 'Vidrio', 'Aluminio', 'Tetrapak', 'Plástico general'],
+        datasets: [{
+          label: '% que lo recicla',
+          data: [71, 65, 58, 52, 38, 29],
+          backgroundColor: [pet, paper, glass, aluminum, '#FF7043', plastic],
+          borderRadius: 6,
+          borderWidth: 0
+        }]
+      },
+      options: {
+        ...baseOpts,
+        indexAxis: 'y',
+        plugins: {
+          ...baseOpts.plugins,
+          legend: { display: false }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 100,
+            ticks: {
+              callback: (v) => v + '%',
+              font: { family: 'Inter', size: 11 }
+            },
+            grid: { color: '#F0F0F0' }
+          },
+          y: { ticks: { font: { family: 'Inter', size: 11 } } }
+        }
+      }
+    });
+  }
+
+  // Chart 3: Evolución
+  const ctxEv = document.getElementById('chart-evolucion');
+  if (ctxEv) {
+    new Chart(ctxEv, {
+      type: 'line',
+      data: {
+        labels: ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
+        datasets: [{
+          label: '% que recicla semanalmente',
+          data: [10, 12, 11, 15, 18, 22, 26, 30],
+          borderColor: primaryGreen,
+          backgroundColor: 'rgba(29,143,78,0.08)',
+          fill: true,
+          tension: 0.4,
+          pointBackgroundColor: primaryGreen,
+          pointRadius: 5,
+          pointHoverRadius: 7,
+          borderWidth: 2.5
+        }]
+      },
+      options: {
+        ...baseOpts,
+        plugins: {
+          ...baseOpts.plugins,
+          legend: { display: false },
+          tooltip: {
+            callbacks: { label: (ctx) => ` ${ctx.parsed.y}% de chilenos` }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: 40,
+            ticks: {
+              callback: (v) => v + '%',
+              font: { family: 'Inter', size: 11 }
+            },
+            grid: { color: '#F0F0F0' }
+          },
+          x: { ticks: { font: { family: 'Inter', size: 11 } } }
+        }
+      }
+    });
+  }
+
+  // Chart 4: Barreras
+  const ctxBar = document.getElementById('chart-barreras');
+  if (ctxBar) {
+    new Chart(ctxBar, {
+      type: 'bar',
+      data: {
+        labels: [
+          'Falta de puntos cercanos',
+          'Falta de tiempo',
+          'No sé qué se puede reciclar',
+          'No hay camión en mi calle',
+          'Da lo mismo (desconfianza)',
+          'No tengo espacio en casa'
+        ],
+        datasets: [{
+          label: '% que lo menciona',
+          data: [62, 45, 38, 34, 28, 22],
+          backgroundColor: [
+            'rgba(211,47,47,.75)',
+            'rgba(211,47,47,.6)',
+            'rgba(211,47,47,.5)',
+            'rgba(211,47,47,.4)',
+            'rgba(211,47,47,.3)',
+            'rgba(211,47,47,.2)'
+          ],
+          borderRadius: 6,
+          borderWidth: 0
+        }]
+      },
+      options: {
+        ...baseOpts,
+        indexAxis: 'y',
+        plugins: {
+          ...baseOpts.plugins,
+          legend: { display: false }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 80,
+            ticks: {
+              callback: (v) => v + '%',
+              font: { family: 'Inter', size: 11 }
+            },
+            grid: { color: '#F0F0F0' }
+          },
+          y: { ticks: { font: { family: 'Inter', size: 11 } } }
+        }
+      }
+    });
+  }
+});
+</script>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>
